@@ -1,3 +1,6 @@
+using GymManagment.DAL.Repositories.Classes;
+using GymManagment.DAL.Repositories.Interfaces;
+
 namespace GYM_MVC01
 {
     public class Program
@@ -8,7 +11,7 @@ namespace GYM_MVC01
 
             // Add services to the container.
             builder.Services.AddControllersWithViews();
-
+            builder.Services.AddScoped<IPlanRepository, PlanRepository>();
             var app = builder.Build();
 
             // Configure the HTTP request pipeline.

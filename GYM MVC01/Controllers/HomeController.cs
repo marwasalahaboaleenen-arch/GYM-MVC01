@@ -1,6 +1,6 @@
-using System.Diagnostics;
-using GYM_MVC01.Models;
+﻿using GYM_MVC01.Models;
 using Microsoft.AspNetCore.Mvc;
+using System.Diagnostics;
 
 namespace GYM_MVC01.Controllers
 {
